@@ -1,4 +1,4 @@
-# Decentralized Carpooling with Algorand Blockchain
+## Decentralized Carpooling with Algorand Blockchain
 
 This is a project developed for my Master's Degree in Computer Science.  
 This work is made for academic purposes and should not be commercialized.
