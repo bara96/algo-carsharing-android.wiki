@@ -1,3 +1,5 @@
+# Decentralized Carpooling with Algorand Blockchain
+
 This is a project developed for my Master's Degree in Computer Science.  
 This work is made for academic purposes and should not be commercialized.
 Feel free to read the paper thesis if you want to know the background of the project, where is explained the study, the development and the technical choices that have been made in oreder to reach the final result.
@@ -8,6 +10,7 @@ I want to underline that this application is not yet ready for a wide adoption b
 **Note**: If you have already familiarity with Blockchain and Algorand I reccomend to start reading from chapter 4.  
 
 ## Abstract
+
 Nowadays, blockchains are increasingly used for the development of applications. Blockchain is, generally, a distributed ledger that is persistent and accessible to anyone. 
 One of the big advantages of the utilization of this technology is the decentralized nature of the software, and we will take advantage of this in order to develop a car pooling management application that, in contrast to the widespread ones, does not rely on any centralized authority. 
 In this project, we will see the logic behind the implementation of a car-pooling application with Algorand Blockchain as a case of study for a decentralized development with Algorand Smart Contracts. 
