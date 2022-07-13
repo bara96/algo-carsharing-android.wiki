@@ -1,13 +1,13 @@
 ## Decentralized Carpooling with Algorand Blockchain
 
-This is a project developed for my Master's Degree in Computer Science.    
+This is a project developed for my Master's Degree in Computer Science.  
 This work is made for academic purposes and should not be commercialized.  
-Feel free to read the paper thesis if you want to know the background of the project, where is explained the study, the development and the technical choices that have been made in oreder to reach the final result.  
+Feel free to read the paper thesis if you want to know the background of the project, where it is explained the study, the development and the technical choices that have been made in order to reach the final result.  
 I want to underline that this application is not yet ready for a wide adoption by the public but it represents a good starting point on a design of a real decentralized application that will aim to solve trust, costs and other issues related to the centralized authority.  
 
 [Master_Thesis_Decentralized_Carpooling_with_Algorand_Blockchain.pdf](https://github.com/bara96/algo-carsharing-android/files/9106331/Master_Thesis___Decentralized_Carpooling_with_Algorand_Blockchain.pdf)  
 
-**Note**: If you have already familiarity with Blockchain and Algorand I reccomend to start reading from chapter 4.  
+**Note**: If you have already familiarity with Blockchain and Algorand I recommend to start reading from chapter 4.  
 
 ## Abstract
 
